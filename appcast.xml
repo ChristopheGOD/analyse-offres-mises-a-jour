@@ -4,6 +4,15 @@
         <title>Analyse Offres</title>
         <item>
             <title>1.1</title>
+            <pubDate>Sun, 29 Nov 2026 16:59:05 +0100</pubDate>
+            <sparkle:version>202611291657</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291657.html</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291657.zip" length="4478066" type="application/octet-stream" sparkle:edSignature="vEPLqFjRVN+7+SHqg3mP67oszQzlHlc7ArENUBqWoUwvCrE0Ka73rxOfnIDrApf07NUSNxO8Xx3GvcUHuJKEDg=="/>
+        </item>
+        <item>
+            <title>1.1</title>
             <pubDate>Sun, 29 Nov 2026 16:55:38 +0100</pubDate>
             <sparkle:version>202611291654</sparkle:version>
             <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
