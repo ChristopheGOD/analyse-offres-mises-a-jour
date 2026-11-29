@@ -4,6 +4,15 @@
         <title>Analyse Offres</title>
         <item>
             <title>1.1</title>
+            <pubDate>Sun, 29 Nov 2026 17:08:00 +0100</pubDate>
+            <sparkle:version>202611291706</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202611291706.html</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202611291706.zip" length="4468131" type="application/octet-stream" sparkle:edSignature="L4BlsKvVQYGowaK1TZjjeqgsJJtwmzzdx8msTbWN3bjnomBJ7cxmWIlf7f39urBDMxNeM7hRzJUMQUczPqj5Aw=="/>
+        </item>
+        <item>
+            <title>1.1</title>
             <pubDate>Sun, 29 Nov 2026 17:06:00 +0100</pubDate>
             <sparkle:version>202611291704</sparkle:version>
             <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291657.html</sparkle:releaseNotesLink>
             <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291657.zip" length="4478066" type="application/octet-stream" sparkle:edSignature="vEPLqFjRVN+7+SHqg3mP67oszQzlHlc7ArENUBqWoUwvCrE0Ka73rxOfnIDrApf07NUSNxO8Xx3GvcUHuJKEDg=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Sun, 29 Nov 2026 16:55:38 +0100</pubDate>
-            <sparkle:version>202611291654</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291654.html</sparkle:releaseNotesLink>
-            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291654.zip" length="4478072" type="application/octet-stream" sparkle:edSignature="riszxK7eU80RT23SwyuIWHqrxqJ7uK+ZK4PZXk5DR4oKTZwy1Z8U3r/CzrTmTyfwX1H91fzRT7TTLjiYK0NwAA=="/>
         </item>
     </channel>
 </rss>
