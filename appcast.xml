@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Analyse Offres</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Sun, 29 Nov 2026 16:55:38 +0100</pubDate>
+            <sparkle:version>202611291654</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291654.html</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Analyse-Offres-1.1-202611291654.zip" length="4478072" type="application/octet-stream" sparkle:edSignature="riszxK7eU80RT23SwyuIWHqrxqJ7uK+ZK4PZXk5DR4oKTZwy1Z8U3r/CzrTmTyfwX1H91fzRT7TTLjiYK0NwAA=="/>
+        </item>
+    </channel>
+</rss>
