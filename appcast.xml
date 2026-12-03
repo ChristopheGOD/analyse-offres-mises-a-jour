@@ -4,6 +4,15 @@
         <title>Analyse Offres</title>
         <item>
             <title>1.1</title>
+            <pubDate>Thu, 03 Dec 2026 22:30:06 +0100</pubDate>
+            <sparkle:version>202612032228</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032228.html</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032228.zip" length="5105636" type="application/octet-stream" sparkle:edSignature="SOk9D0zMBl3YBRMFcxKu4ULdAu2O04Kwa2ak0GseXzfrwq8c41a1TGKEyokHRNwKzFcy33qwwq4sqDaROPNBCg=="/>
+        </item>
+        <item>
+            <title>1.1</title>
             <pubDate>Thu, 03 Dec 2026 22:25:54 +0100</pubDate>
             <sparkle:version>202612032224</sparkle:version>
             <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032207.html</sparkle:releaseNotesLink>
             <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032207.zip" length="5081514" type="application/octet-stream" sparkle:edSignature="rJPw4Bd0Yd8XgjO3YIS4Rk+QFE9WyXXON9dXWBrMoZipRP+7xsZPHReWjDCTgG4TxiAFgk/Kevw1gWuk/O0ECA=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Thu, 03 Dec 2026 20:01:31 +0100</pubDate>
-            <sparkle:version>202612032000</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032000.html</sparkle:releaseNotesLink>
-            <enclosure url="https://raw.githubusercontent.com/ChristopheGOD/analyse-offres-mises-a-jour/main/Adjudia-1.1-202612032000.zip" length="5016182" type="application/octet-stream" sparkle:edSignature="o5U5dRZqqs4JY5W0Aqh1gFivVU6jgMXCri68EcJ643Zpgebxn/BubnTlbqQAJTXELDv0BLcezXtVKrLmSzU4Dw=="/>
         </item>
     </channel>
 </rss>
